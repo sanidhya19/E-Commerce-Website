@@ -145,15 +145,12 @@ MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
-STRIPE_PUBLIC_KEY = ***REMOVED***
-STRIPE_SECRET_KEY = ***REMOVED***
-STRIPE_WEBHOOK_SECRET = ***REMOVED***
+STRIPE_PUBLIC_KEY = " "
+STRIPE_SECRET_KEY = " "
+STRIPE_WEBHOOK_SECRET = " "
 
 
-CSRF_TRUSTED_ORIGINS = [
-    "https://c484-103-39-135-218.ngrok-free.app",
-    "https://c484-103-39-135-218.ngrok-free.app",
-]
+CSRF_TRUSTED_ORIGINS = [ " "]
 
 CSRF_COOKIE_SECURE = True
 
